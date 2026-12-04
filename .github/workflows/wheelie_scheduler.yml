@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
-        uses: actions/checkout@v5
+        uses: linuxserver/github-workflows/.github/actions/checkout@v1
 
       - name: Check for updates and trigger
         run: |
