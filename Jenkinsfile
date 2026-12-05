@@ -25,7 +25,7 @@ pipeline {
           }
           axis {
             name 'MATRIXDISTRO'
-            values 'ubuntu-noble', 'ubuntu-resolute', 'alpine-3.22', 'alpine-3.23', 'alpine-3.24'
+            values 'ubuntu-noble', 'ubuntu-resolute', 'alpine-3.22', 'alpine-3.23', 'alpine-3.24', 'alpine-3.25'
           }
         }
         /* excludes {
